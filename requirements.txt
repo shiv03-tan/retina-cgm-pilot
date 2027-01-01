@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+torch
+timm>=1.0.32
+pydicom>=3
+pylibjpeg[all]
+tabpfn
