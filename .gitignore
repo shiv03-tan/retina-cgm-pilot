@@ -1,0 +1,7 @@
+# Never commit participant data or anything derived from it
+*
+!.gitignore
+!README.md
+!requirements.txt
+!*.py
+!*.sh
